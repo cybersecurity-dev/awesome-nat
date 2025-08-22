@@ -1,4 +1,8 @@
-# Awesome [NATS](https://nats.io/) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) 
+<p align="center"><a href="https://nats.io/">
+  <img width="25%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/nats_logo.png" />
+</a></p>
+
+# Awesome [NATS](https://en.wikipedia.org/wiki/NATS_Messaging) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) 
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/NATS_io/)
 <p align="center">
     <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
