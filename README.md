@@ -1,8 +1,13 @@
-<p align="center"><a href="https://nats.io/">
-  <img width="25%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/nats_logo.png" />
-</a></p>
+<div align="center">
+    <p align="center">
+        <a href="https://nats.io/">
+          <img width="25%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/nats_logo.png" />
+        </a>
+    </p>
 
-# Awesome [NATS](https://en.wikipedia.org/wiki/NATS_Messaging) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) 
+# **`Awesome`** [NATS](https://wikipedia.org/wiki/NATS_Messaging) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+</div>
+
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]()
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/NATS_io/)
 <p align="center">
