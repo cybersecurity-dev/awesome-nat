@@ -1,9 +1,53 @@
 <div align="center">
     <p align="center">
         <a href="https://nats.io/">
-          <img width="25%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/nats_logo.png" />
+          <img width="15%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/nats_logo.png" />
         </a>
     </p>
+
+```mermaid
+flowchart TD
+    A["Does your application need communication between services?"]
+
+    A -->|No| B["Do Not Use NATS"]
+    A -->|Yes| C{"Communication pattern?"}
+
+    C -->|Simple synchronous API| D["HTTP / gRPC"]
+    C -->|Asynchronous messaging| E{"Need message persistence?"}
+
+    E -->|No| F{"Need low-latency communication?"}
+    F -->|Yes| G["Core NATS"]
+    F -->|No| H["Evaluate Simpler Alternatives"]
+
+    E -->|Yes| I{"Need message replay or recovery?"}
+    I -->|Yes| J{"Long-term event retention?"}
+    I -->|No| K["NATS JetStream"]
+
+    J -->|Yes| L["Evaluate Apache Kafka"]
+    J -->|No| K
+
+    C -->|Background jobs| M{"Complex message routing?"}
+    M -->|Yes| N["RabbitMQ"]
+    M -->|No| O["NATS JetStream Work Queue"]
+
+    C -->|Real-time events| P{"Can messages be lost?"}
+    P -->|Yes| G
+    P -->|No| K
+
+    C -->|Edge / IoT| Q{"Distributed locations?"}
+    Q -->|Yes| R["NATS with Leaf Nodes"]
+    Q -->|No| S["NATS or MQTT Broker"]
+
+    classDef start fill:#263238,color:#fff,stroke:#455A64,stroke-width:3px
+    classDef decision fill:#FFF3E0,color:#E65100,stroke:#FB8C00,stroke-width:2px
+    classDef nats fill:#E8F5E9,color:#1B5E20,stroke:#43A047,stroke-width:2px
+    classDef alternative fill:#E3F2FD,color:#0D47A1,stroke:#1976D2,stroke-width:2px
+
+    class A start
+    class C,E,F,I,J,M,P,Q decision
+    class G,K,O,R,S nats
+    class B,D,H,L,N alternative
+```
 
 # **`Awesome`** [NATS](https://wikipedia.org/wiki/NATS_Messaging) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 </div>
