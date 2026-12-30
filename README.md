@@ -19,6 +19,86 @@
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
 </p>
 
+```mermaid
+timeline
+    title NATS Messaging System Evolution (2010-2026)
+
+    2010 : NATS Created
+         : Derek Collison
+         : Initial Ruby implementation
+         : Cloud Foundry messaging
+         : Lightweight publish-subscribe
+
+    2011 : Early NATS Development
+         : Queue groups
+         : Automatic unsubscribe
+         : Subscription management
+
+    2012 : NATS Go Implementation
+         : Go-based messaging server
+         : Improved deployment simplicity
+         : Lightweight server architecture
+
+    2013 : NATS Ecosystem Expansion
+         : Client library development
+         : Distributed application messaging
+
+    2015 : Cloud-Native Messaging
+         : Microservice communication
+         : Lightweight messaging infrastructure
+
+    2016 : NATS Streaming
+         : STAN messaging layer
+         : Message persistence
+         : Durable subscriptions
+
+    2018 : CNCF Incubation
+         : Cloud Native Computing Foundation
+         : Open-source governance
+         : Growing cloud-native adoption
+
+    2019 : NATS 2.0
+         : Decentralized security
+         : Accounts and permissions
+         : Superclusters
+         : Leaf nodes
+
+    2020 : JetStream Development
+         : Native persistence architecture
+         : Stream storage
+         : Message replay
+
+    2021 : NATS 2.2
+         : JetStream generally available
+         : Native MQTT support
+         : WebSocket connectivity
+         : At-least-once delivery
+
+    2022 : NATS 2.9
+         : JetStream improvements
+         : Streaming reliability
+         : Performance enhancements
+
+    2023 : NATS 2.10
+         : Server and JetStream improvements
+         : Operational enhancements
+
+    2024 : NATS Ecosystem Development
+         : Cloud and edge messaging
+         : Streaming operations
+         : Security and performance updates
+
+    2025 : NATS 2.11 and 2.12
+         : JetStream enhancements
+         : Distributed consumer improvements
+         : Messaging performance
+
+    2026 : NATS 2.15
+         : Continued messaging development
+         : JetStream improvements
+         : CNCF graduation
+         : Cloud and edge integration
+```
 ## 📖 Contents
 - [My Other Awesome Lists](#my-other-awesome-lists)
 - [Contributing](#contributing)
